@@ -1,0 +1,61 @@
+
+h1{
+    color:rgb(238, 0, 255);
+    text-align:center;
+    text-decoration:underline;
+}
+h3{
+    color:rgb(29, 27, 27);
+    text-align:center;
+    border: 2px solid rgb(0, 0, 0);
+    background-color: rgb(205, 255, 221);
+    margin: 20px auto;
+    width: 200px;
+}
+
+marquee{
+    background-color: rgb(255, 140, 0);
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+    border: 2px solid black;
+}
+
+
+p{
+    color:rgb(29, 27, 27);
+    font-size:20px;
+    text-align:center;
+    border: 2px solid rgb(0, 0, 0);
+    background-color: blanchedalmond;
+}
+img{
+   width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+hr{
+    border: 1px solid black;
+    margin: 20px 0;
+}
+form{
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    width: 350px;
+    margin: auto;
+    border: 2px solid black;
+}
+.join-btn{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.milk{
+    display: block;
+    margin: 20px auto;
+}
